@@ -68,9 +68,10 @@ jobs:
       - name: 'Run YAPB++ tests'
         run:  cd YAPB++/tests && ./run_tests.sh
 
+      # Under valgrind, GAP cannot locate its root by itself
       - name: 'Run Valgrind tests'
         run: |
-            valgrind -q --trace-children=yes --suppressions=scripts/gap-suppressions.valgrind gap -A -q -l "/tmp/gaproot;" tst/testvalgrind.g
+            valgrind -q --trace-children=yes --suppressions=scripts/gap-suppressions.valgrind gap -A -q -l "/tmp/gaproot;$GAPROOT" tst/testvalgrind.g
 
       - uses: gap-actions/process-coverage@v3
       - uses: codecov/codecov-action@v6
