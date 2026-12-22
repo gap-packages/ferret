@@ -20,7 +20,7 @@ If you are interested in if Ferret can be applied to another problem, please con
 <Section Label="Replacing Built-in functionality">
 <Heading>Replacing Built-in functionality</Heading>
 
-Ferret automatically installs methods which replace GAP's a number of GAP's built-in functionality:
+Ferret automatically installs methods which replace a number of GAP's built-in functionality:
 
 <List>
     <Item>
@@ -64,7 +64,7 @@ intersects a list of permutation groups.
 
 The unusual feature is that these permutation groups can be represented in a variety of ways.
 They can be usual GAP permutation groups given as a list of generators, or they can be the group
-which is the stabilizer of combinatorial object under some action.
+which is the stabilizer of a combinatorial object under some action.
 
 Larger problems are then composed from these pieces. For example, the stabilizer of a set S under
 a group G can be expressed as the intersection of the group which stabilizes the set S and the group G.

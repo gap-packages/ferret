@@ -435,13 +435,13 @@ _FERRET_DEFAULT_OPTIONS := MakeImmutable(rec(searchValueHeuristic := "RBase",
 ##  <Ref Func="ConStabilize" Label="for an object and an action"/>.
 ##
 ##  The optional second argument allows configuration options to be
-##  passed in. These follow options are supported:
+##  passed in. The following options are supported:
 ##
 ##  <List>
 ##  <Mark><C>rbaseCellHeuristic</C> (default "smallest")</Mark>
 ##  <Item>
 ##      The cell to be branched on. This is the option which will most
-##      effect the time taken to search. the default is usually best.
+##      affect the time taken to search. the default is usually best.
 ##
 ##      Other options are: "First" (first cell), "Largest" (largest cell),
 ##      "smallest2" (the 2nd smallest cell), "random" (a random cell)

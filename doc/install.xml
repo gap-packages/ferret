@@ -43,7 +43,7 @@ directory).
 </Item>
 </List>
 
-In the latter case one one must start &GAP; with the <C>-l</C> option,
+In the latter case one must start &GAP; with the <C>-l</C> option,
 e.g.&nbsp;if your private <F>pkg</F> directory is a subdirectory of 
 <F>mygap</F> in your home directory you might type:
 <P/>
