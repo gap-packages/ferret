@@ -1,10 +1,10 @@
 The GAP 4 package `ferret'
 ==========================
 
-Ferret is a reimplementation of parts Jeffery Leon's Partition Backtrack
+Ferret is a reimplementation of parts of Jeffery Leon's Partition Backtrack
 framework in C++, with extensions including:
 
-* Ability to intersect many group simultaneously.
+* Ability to intersect many groups simultaneously.
 * Improved refiners based on orbital graphs.
 
 This package currently supports:
